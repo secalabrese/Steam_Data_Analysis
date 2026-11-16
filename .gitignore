@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Exclude Steam dataset files
+data/*.csv
+data/*.zip
+
+# Exclude Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
